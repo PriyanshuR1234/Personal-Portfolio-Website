@@ -1,0 +1,56 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Distribution/Build directories
+build/
+dist/
+public/build/
+
+# Compiled artifacts
+*.tsbuildinfo
+.eslintcache
+
+# Optional caches
+.npm
+.yarn-cache
+.parcel-cache
+.vitepress-temp
+.cache
+.next/ # For Next.js projects
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE/Editor-specific files
+.idea/ # JetBrains IDEs
+.vscode/ # VS Code (optional, if you want to ignore specific workspace settings)
+*.suo
+*.user
+*.cas
+*.sap
+
+# OS-specific files
+.DS_Store # macOS
+Thumbs.db # Windows
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# Coverage directory used by tools like istanbul
+coverage/
